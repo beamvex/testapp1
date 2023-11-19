@@ -11,7 +11,9 @@
       "resizeMode": "contain",
       "backgroundColor": "#7d34eb"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.anonymous.testapp1"
@@ -20,7 +22,8 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      }
+      },
+      "package": "com.anonymous.testapp1"
     },
     "web": {
       "favicon": "./assets/favicon.png"
