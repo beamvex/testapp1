@@ -15,6 +15,7 @@
 		B18059E884C0ABDD17F3DC3D /* ExpoModulesProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC715A2D49A985799AEE119 /* ExpoModulesProvider.swift */; };
 		BB2F792D24A3F905000567C9 /* Expo.plist in Resources */ = {isa = PBXBuildFile; fileRef = BB2F792C24A3F905000567C9 /* Expo.plist */; };
 		D78E71FF489A4BD8B5BA0E67 /* noop-file.swift in Sources */ = {isa = PBXBuildFile; fileRef = F28D2D67540E4C689BDF2419 /* noop-file.swift */; };
+		B0D28963FAB949F387B8CAC9 /* KdamThmorPro-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 544D3C04522247C591D744EE /* KdamThmorPro-Regular.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -33,6 +34,7 @@
 		FAC715A2D49A985799AEE119 /* ExpoModulesProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExpoModulesProvider.swift; path = "Pods/Target Support Files/Pods-testapp1/ExpoModulesProvider.swift"; sourceTree = "<group>"; };
 		F28D2D67540E4C689BDF2419 /* noop-file.swift */ = {isa = PBXFileReference; name = "noop-file.swift"; path = "testapp1/noop-file.swift"; sourceTree = "<group>"; fileEncoding = 4; lastKnownFileType = sourcecode.swift; explicitFileType = undefined; includeInIndex = 0; };
 		80BA2AE0EA1240BBA795CDBE /* testapp1-Bridging-Header.h */ = {isa = PBXFileReference; name = "testapp1-Bridging-Header.h"; path = "testapp1/testapp1-Bridging-Header.h"; sourceTree = "<group>"; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; explicitFileType = undefined; includeInIndex = 0; };
+		544D3C04522247C591D744EE /* KdamThmorPro-Regular.ttf */ = {isa = PBXFileReference; name = "KdamThmorPro-Regular.ttf"; path = "../assets/fonts/KdamThmorPro-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -88,6 +90,7 @@
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				D65327D7A22EEC0BE12398D9 /* Pods */,
 				D7E4C46ADA2E9064B798F356 /* ExpoModulesProviders */,
+				15D22155481949F5AFEA2843 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -135,6 +138,15 @@
 			);
 			name = ExpoModulesProviders;
 			sourceTree = "<group>";
+		};
+		15D22155481949F5AFEA2843 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				544D3C04522247C591D744EE /* KdamThmorPro-Regular.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -200,6 +212,7 @@
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				3E461D99554A48A4959DE609 /* SplashScreen.storyboard in Resources */,
 				BB56BA3FE94B4D22B13D90FB /* testapp1-Bridging-Header.h in Resources */,
+				B0D28963FAB949F387B8CAC9 /* KdamThmorPro-Regular.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
