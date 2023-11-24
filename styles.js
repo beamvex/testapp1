@@ -48,9 +48,12 @@ export const styles = StyleSheet.create({
         flexDirection: "row"
     },
     card: {
-        height: 350,
+
         backgroundColor: "#fff",
         marginTop: 7
+    },
+    cardImg: {
+        height: 350,
     },
     scrollArea: {
 

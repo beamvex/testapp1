@@ -10,6 +10,7 @@ import { images } from "./imagelist";
 import { styles } from "./styles";
 import TitleBar from "./TitleBar";
 import NavBar from "./NavBar";
+import Card from "./Card";
 
 
 export default function App() {
@@ -33,7 +34,7 @@ export default function App() {
       <SafeAreaView style={styles.main}>
         <ScrollView style={styles.scrollArea}>
           {images.map(function (img, i) {
-            return <Image style={styles.card} source={img}></Image>;
+            return <Card source={img}></Card>;
           })}
 
         </ScrollView>
