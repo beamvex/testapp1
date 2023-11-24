@@ -1,0 +1,248 @@
+
+> testapp1@1.0.0 ios
+> expo run:ios
+
+› Planning build
+› Compiling react-native Pods/React-RCTText » RCTVirtualTextViewManager.m
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTActionSheetManager.h:12:1)
+
+  10 | #import <React/RCTBridge.h>
+  11 | 
+> 12 | @interface RCTActionSheetManager : NSObject <RCTBridgeModule>
+     | ^ duplicate interface definition for class 'RCTActionSheetManager'
+  13 | 
+  14 | @end
+  15 | 
+
+› Compiling react-native Pods/React-RCTText » RCTVirtualTextViewManager\ 2.m
+› Compiling react-native Pods/React-RCTText » RCTVirtualTextShadowView.m
+› Compiling react-native Pods/React-RCTText » RCTUITextView.m
+› Compiling react-native Pods/React-RCTText » RCTVirtualTextShadowView\ 2.m
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTActionSheetManager.h:12:1)
+
+  10 | #import <React/RCTBridge.h>
+  11 | 
+> 12 | @interface RCTActionSheetManager : NSObject <RCTBridgeModule>
+     | ^ duplicate interface definition for class 'RCTActionSheetManager'
+  13 | 
+  14 | @end
+  15 | 
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTAlertController.h:10:1)
+
+   8 | #import <UIKit/UIKit.h>
+   9 | 
+> 10 | @interface RCTAlertController : UIAlertController
+     | ^ duplicate interface definition for class 'RCTAlertController'
+  11 | 
+  12 | - (void)show:(BOOL)animated completion:(void (^)(void))completion;
+  13 | - (void)hide;
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTAlertManager.h:13:28)
+
+  11 | #import <React/RCTInvalidating.h>
+  12 | 
+> 13 | typedef NS_ENUM(NSInteger, RCTAlertViewStyle) {
+     |                            ^ redefinition of 'RCTAlertViewStyle'
+  14 |   RCTAlertViewStyleDefault = 0,
+  15 |   RCTAlertViewStyleSecureTextInput,
+  16 |   RCTAlertViewStylePlainTextInput,
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTAlertManager.h:14:3)
+
+  12 | 
+  13 | typedef NS_ENUM(NSInteger, RCTAlertViewStyle) {
+> 14 |   RCTAlertViewStyleDefault = 0,
+     |   ^ redefinition of enumerator 'RCTAlertViewStyleDefault'
+  15 |   RCTAlertViewStyleSecureTextInput,
+  16 |   RCTAlertViewStylePlainTextInput,
+  17 |   RCTAlertViewStyleLoginAndPasswordInput
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTAlertManager.h:15:3)
+
+  13 | typedef NS_ENUM(NSInteger, RCTAlertViewStyle) {
+  14 |   RCTAlertViewStyleDefault = 0,
+> 15 |   RCTAlertViewStyleSecureTextInput,
+     |   ^ redefinition of enumerator 'RCTAlertViewStyleSecureTextInput'
+  16 |   RCTAlertViewStylePlainTextInput,
+  17 |   RCTAlertViewStyleLoginAndPasswordInput
+  18 | };
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTAlertManager.h:16:3)
+
+  14 |   RCTAlertViewStyleDefault = 0,
+  15 |   RCTAlertViewStyleSecureTextInput,
+> 16 |   RCTAlertViewStylePlainTextInput,
+     |   ^ redefinition of enumerator 'RCTAlertViewStylePlainTextInput'
+  17 |   RCTAlertViewStyleLoginAndPasswordInput
+  18 | };
+  19 | 
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTAlertManager.h:17:3)
+
+  15 |   RCTAlertViewStyleSecureTextInput,
+  16 |   RCTAlertViewStylePlainTextInput,
+> 17 |   RCTAlertViewStyleLoginAndPasswordInput
+     |   ^ redefinition of enumerator 'RCTAlertViewStyleLoginAndPasswordInput'
+  18 | };
+  19 | 
+  20 | @interface RCTAlertManager : NSObject <RCTBridgeModule, RCTInvalidating>
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTAlertManager.h:20:1)
+
+  18 | };
+  19 | 
+> 20 | @interface RCTAlertManager : NSObject <RCTBridgeModule, RCTInvalidating>
+     | ^ duplicate interface definition for class 'RCTAlertManager'
+  21 | 
+  22 | @end
+  23 | 
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTAppearance.h:19:1)
+
+  17 | RCT_EXTERN NSString *RCTColorSchemePreference(UITraitCollection *traitCollection);
+  18 | 
+> 19 | @interface RCTAppearance : RCTEventEmitter <RCTBridgeModule>
+     | ^ duplicate interface definition for class 'RCTAppearance'
+  20 | @end
+  21 | 
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTAppState.h:10:1)
+
+   8 | #import <React/RCTEventEmitter.h>
+   9 | 
+> 10 | @interface RCTAppState : RCTEventEmitter
+     | ^ duplicate interface definition for class 'RCTAppState'
+  11 | 
+  12 | @end
+  13 | 
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTClipboard.h:10:1)
+
+   8 | #import <React/RCTBridgeModule.h>
+   9 | 
+> 10 | @interface RCTClipboard : NSObject <RCTBridgeModule>
+     | ^ duplicate interface definition for class 'RCTClipboard'
+  11 | 
+  12 | @end
+  13 | 
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTDeviceInfo.h:12:1)
+
+  10 | #import <React/RCTBridge.h>
+  11 | 
+> 12 | @interface RCTDeviceInfo : NSObject <RCTBridgeModule>
+     | ^ duplicate interface definition for class 'RCTDeviceInfo'
+  13 | 
+  14 | @end
+  15 | 
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTDevLoadingView.h:11:1)
+
+   9 | #import <React/RCTDevLoadingViewProtocol.h>
+  10 | 
+> 11 | @interface RCTDevLoadingView : NSObject <RCTDevLoadingViewProtocol, RCTBridgeModule>
+     | ^ duplicate interface definition for class 'RCTDevLoadingView'
+  12 | @end
+  13 | 
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTDevSplitBundleLoader.h:12:1)
+
+  10 | #import <UIKit/UIKit.h>
+  11 | 
+duplicate interface definition for class 'RCTActionSheetManager'> 12 | @interface RCTDevSplitBundleLoader : NSObject <RCTBridgeModule, RCTJSScriptLoaderModule>
+     | ^ duplicate interface definition for class 'RCTDevSplitBundleLoader'
+  13 | @end
+  14 | 
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTEventDispatcher.h:17:1)
+
+  15 |  * provides some convenience methods for generating event calls.
+  16 |  */
+> 17 | @interface RCTEventDispatcher : NSObject <RCTEventDispatcherProtocol, RCTInitializing>
+     | ^ duplicate interface definition for class 'RCTEventDispatcher'
+  18 | @end
+  19 | 
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTFPSGraph.h:14:1)
+
+  12 | #if RCT_DEV
+  13 | 
+> 14 | @interface RCTFPSGraph : UIView
+     | ^ duplicate interface definition for class 'RCTFPSGraph'
+  15 | 
+  16 | @property (nonatomic, assign, readonly) NSUInteger FPS;
+  17 | @property (nonatomic, assign, readonly) NSUInteger maxFPS;
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTFPSGraph.h:16:52)
+
+  14 | @interface RCTFPSGraph : UIView
+  15 | 
+> 16 | @property (nonatomic, assign, readonly) NSUInteger FPS;
+     |                                                    ^ property has a previous declaration
+  17 | @property (nonatomic, assign, readonly) NSUInteger maxFPS;
+  18 | @property (nonatomic, assign, readonly) NSUInteger minFPS;
+  19 | 
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTFPSGraph.h:17:52)
+
+  15 | 
+  16 | @property (nonatomic, assign, readonly) NSUInteger FPS;
+> 17 | @property (nonatomic, assign, readonly) NSUInteger maxFPS;
+     |                                                    ^ property has a previous declaration
+  18 | @property (nonatomic, assign, readonly) NSUInteger minFPS;
+  19 | 
+  20 | - (instancetype)initWithFrame:(CGRect)frame color:(UIColor *)color NS_DESIGNATED_INITIALIZER;
+
+
+❌  (ios/Pods/Headers/Public/React-Core/React/RCTFPSGraph.h:18:52)
+
+  16 | @property (nonatomic, assign, readonly) NSUInteger FPS;
+  17 | @property (nonatomic, assign, readonly) NSUInteger maxFPS;
+> 18 | @property (nonatomic, assign, readonly) NSUInteger minFPS;
+     |                                                    ^ property has a previous declaration
+  19 | 
+  20 | - (instancetype)initWithFrame:(CGRect)frame color:(UIColor *)color NS_DESIGNATED_INITIALIZER;
+  21 | 
+
+
+❌  fatal error: too many errors emitted, stopping now [-ferror-limit=]
+
+
+
+❌  (node_modules/react-native/Libraries/Text/VirtualText/RCTVirtualTextShadowView 2.m:8:9)
+
+   6 |  */
+   7 | 
+>  8 | #import <React/RCTVirtualTextShadowView.h>
+     |         ^ could not build module 'React'
+   9 | 
+  10 | #import <React/RCTShadowView+Layout.h>
+  11 | #import <yoga/Yoga.h>
+
+› Compiling react-native Pods/React-RCTText » RCTUITextField.m
+    Run script build phase '[CP-User] Generate app.config for prebuilt Constants.manifest' will be run during every build because it does not specify any outputs. To address this warning, either add output dependencies to the script phase, or configure it to run in every build by unchecking "Based on dependency analysis" in the script phase. (in target 'EXConstants' from project 'Pods')
+    Run script build phase 'Start Packager' will be run during every build because it does not specify any outputs. To address this warning, either add output dependencies to the script phase, or configure it to run in every build by unchecking "Based on dependency analysis" in the script phase. (in target 'testapp1' from project 'testapp1')
+    Run script build phase 'Bundle React Native code and images' will be run during every build because it does not specify any outputs. To address this warning, either add output dependencies to the script phase, or configure it to run in every build by unchecking "Based on dependency analysis" in the script phase. (in target 'testapp1' from project 'testapp1')
+
+› 22 error(s), and 3 warning(s)
+

@@ -16,6 +16,7 @@ export default function App() {
     Quicksand_300Light,
     KdamThmorPro_400Regular,
   });
+  
   if (!fontsLoaded) {
     return <Text>Loading...</Text>;
   }
