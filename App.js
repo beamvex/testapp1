@@ -2,10 +2,11 @@ import { Quicksand_300Light } from "@expo-google-fonts/quicksand";
 import { KdamThmorPro_400Regular } from "@expo-google-fonts/kdam-thmor-pro";
 import { useFonts } from "expo-font";
 import { StatusBar } from "expo-status-bar";
-import { Button, StyleSheet, Text, View } from "react-native";
+import { ScrollView, SafeAreaView, StyleSheet, Text, View } from "react-native";
 import "@expo/match-media";
 import { useMediaQuery } from "react-responsive";
 import Ionicons from "@expo/vector-icons/Ionicons";
+
 
 export default function App() {
   const isTabletOrMobileDevice = useMediaQuery({
@@ -16,17 +17,18 @@ export default function App() {
     Quicksand_300Light,
     KdamThmorPro_400Regular,
   });
-  
+
   if (!fontsLoaded) {
     return <Text>Loading...</Text>;
   }
 
   return (
     <View style={styles.container}>
+      <StatusBar style="auto" />
       <View
         style={isTabletOrMobileDevice ? styles.titlebar : styles.titlebarTablet}
       >
-        <StatusBar style="auto" />
+
         <Text
           style={
             isTabletOrMobileDevice ? styles.logoText : styles.logoTextTablet
@@ -34,13 +36,21 @@ export default function App() {
         >
           The Unsocial Network
         </Text>
+        <View style={
+          styles.toolbarButtons
+        }>
+          <Ionicons name="md-checkmark-circle" size={32} color="#7d34eb" />
+          <Ionicons name="md-checkmark-circle" size={32} color="#7d34eb" />
+          <Ionicons name="md-checkmark-circle" size={32} color="#7d34eb" />
+        </View>
       </View>
-      <View style={styles.main}>
-        <Button
-          title="Press me"
-          onPress={() => alert("Simple Button pressed")}
-        />
-      </View>
+      <SafeAreaView style={styles.main}>
+        <ScrollView style={styles.scrollArea}>
+          <View style={styles.card}></View>
+          <View style={styles.card}></View>
+          <View style={styles.card}></View>
+        </ScrollView>
+      </SafeAreaView>
       <View
         style={isTabletOrMobileDevice ? styles.navbar : styles.navbarTablet}
       >
@@ -48,7 +58,7 @@ export default function App() {
         <Ionicons name="md-checkmark-circle" size={32} color="#7d34eb" />
         <Ionicons name="md-checkmark-circle" size={32} color="#7d34eb" />
       </View>
-    </View>
+    </View >
   );
 }
 
@@ -58,14 +68,18 @@ const styles = StyleSheet.create({
     backgroundColor: "#7d34eb",
   },
   titlebar: {
-    paddingTop: 40,
+    paddingTop: 50,
     padding: 10,
     backgroundColor: "#ffffff",
+    flexDirection: "row",
+    justifyContent: "space-between",
   },
   titlebarTablet: {
     paddingTop: 20,
     padding: 10,
     backgroundColor: "#ffffff",
+    flexDirection: "row",
+    justifyContent: "space-between",
   },
   navbar: {
     paddingBottom: 40,
@@ -91,5 +105,17 @@ const styles = StyleSheet.create({
     fontSize: 34,
     fontFamily: "KdamThmorPro_400Regular",
   },
-  main: { flex: 1, alignItems: "stretch" },
+  main: { flex: 1 },
+  toolbarButtons: {
+    flexDirection: "row"
+  },
+  card: {
+    height: 350,
+    backgroundColor: "#fff",
+    marginTop: 7
+  },
+  scrollArea: {
+
+  }
+
 });
