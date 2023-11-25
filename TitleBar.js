@@ -16,9 +16,9 @@ export default function TitleBar(props) {
         <View style={
             styles.toolbarButtons
         }>
-            <Ionicons name="md-checkmark-circle" size={32} color="#7d34eb" />
-            <Ionicons name="md-checkmark-circle" size={32} color="#7d34eb" />
-            <Ionicons name="md-checkmark-circle" size={32} color="#7d34eb" />
+
+            <Ionicons name="md-heart-outline" size={26} color="#7d34eb" style={styles.toolbarIcon} />
+            <Ionicons name="md-paper-plane-outline" size={26} color="#7d34eb" style={styles.toolbarIcon} />
         </View>
     </View>
 }

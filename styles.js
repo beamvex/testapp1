@@ -11,6 +11,7 @@ export const styles = StyleSheet.create({
         backgroundColor: "#ffffff",
         flexDirection: "row",
         justifyContent: "space-between",
+        paddingHorizontal: 10
     },
     titlebarTablet: {
         paddingTop: 20,
@@ -18,6 +19,10 @@ export const styles = StyleSheet.create({
         backgroundColor: "#ffffff",
         flexDirection: "row",
         justifyContent: "space-between",
+        paddingHorizontal: 20
+    },
+    toolbarIcon: {
+        paddingHorizontal: 5
     },
     navbar: {
         paddingBottom: 40,
@@ -25,6 +30,7 @@ export const styles = StyleSheet.create({
         backgroundColor: "#ffffff",
         flexDirection: "row",
         justifyContent: "space-between",
+        paddingHorizontal: 20
     },
     navbarTablet: {
         paddingBottom: 20,
@@ -32,6 +38,7 @@ export const styles = StyleSheet.create({
         backgroundColor: "#ffffff",
         flexDirection: "row",
         justifyContent: "space-between",
+        paddingHorizontal: 20
     },
     logoText: {
         color: "#7d34eb",
@@ -57,6 +64,21 @@ export const styles = StyleSheet.create({
     },
     scrollArea: {
 
+    },
+    row: {
+        flexDirection: "row",
+        paddingHorizontal: 5
+
+    },
+    userName: {
+        alignContent: "center",
+        justifyContent: "center",
+        paddingHorizontal: 5
+    },
+    userNameText: {
+        color: "#7d34eb",
+        fontSize: 13,
+        fontFamily: "KdamThmorPro_400Regular",
     }
 
 });
