@@ -17,8 +17,8 @@ export default function TitleBar(props) {
             styles.toolbarButtons
         }>
 
-            <Ionicons name="md-heart-outline" size={26} color="#7d34eb" style={styles.toolbarIcon} />
-            <Ionicons name="md-paper-plane-outline" size={26} color="#7d34eb" style={styles.toolbarIcon} />
+            <Ionicons name="md-heart-outline" size={24} color="#7d34eb" style={styles.toolbarIcon} />
+            <Ionicons name="md-paper-plane-outline" size={24} color="#7d34eb" style={styles.toolbarIcon} />
         </View>
     </View>
 }

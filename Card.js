@@ -12,18 +12,19 @@ export default function Card(props) {
         </View>
         <Image style={styles.cardImg} source={props.source}></Image>
         <View style={styles.row}>
+
             <View style={
                 styles.toolbarButtons
             }>
-                <Text style={styles.userNameText}>Comments</Text>
+                <Ionicons name="md-heart-outline" size={24} color="#7d34eb" style={styles.toolbarIcon} />
+                <Ionicons name="chatbubble-outline" size={24} color="#7d34eb" style={styles.toolbarIcon} />
+                <Ionicons name="md-paper-plane-outline" size={24} color="#7d34eb" style={styles.toolbarIcon} />
             </View>
-            <View style={
-                styles.toolbarButtons
-            }>
-                <Ionicons name="md-checkmark-circle" size={32} color="#7d34eb" />
-                <Ionicons name="md-checkmark-circle" size={32} color="#7d34eb" />
-                <Ionicons name="md-checkmark-circle" size={32} color="#7d34eb" />
-            </View>
+        </View>
+        <View style={
+            styles.toolbarButtons
+        }>
+            <Text style={styles.userNameText}>Comments</Text>
         </View>
     </View>
 }

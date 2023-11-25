@@ -11,7 +11,7 @@ export const styles = StyleSheet.create({
         backgroundColor: "#ffffff",
         flexDirection: "row",
         justifyContent: "space-between",
-        paddingHorizontal: 10
+        paddingHorizontal: 15
     },
     titlebarTablet: {
         paddingTop: 20,
@@ -22,7 +22,8 @@ export const styles = StyleSheet.create({
         paddingHorizontal: 20
     },
     toolbarIcon: {
-        paddingHorizontal: 5
+        paddingHorizontal: 5,
+        paddingVertical: 5
     },
     navbar: {
         paddingBottom: 40,
@@ -57,7 +58,7 @@ export const styles = StyleSheet.create({
     card: {
 
         backgroundColor: "#fff",
-        marginTop: 7
+        marginTop: 0
     },
     cardImg: {
         height: 350,
@@ -77,7 +78,7 @@ export const styles = StyleSheet.create({
     },
     userNameText: {
         color: "#7d34eb",
-        fontSize: 13,
+        fontSize: 12,
         fontFamily: "KdamThmorPro_400Regular",
     }
 
